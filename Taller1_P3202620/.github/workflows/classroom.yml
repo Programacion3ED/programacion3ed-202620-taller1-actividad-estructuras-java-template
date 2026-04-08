@@ -20,4 +20,5 @@ jobs:
           cache: maven
 
       - name: Compilar y ejecutar pruebas
+        working-directory: Taller1_P3202620
         run: mvn -B test
